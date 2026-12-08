@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10172a">
+  <meta name="description" content="Meet Prayer Times, the Arabic and English Android app for local salah times, adhan reminders, Qibla, azkar and Ramadan.">
+  <title>Prayer Times · مواقيت الصلاة</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-ar="انتقل إلى المحتوى">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-local>
+        <img src="assets/app-icon.png" width="43" height="43" alt="">
+        <span>Prayer Times<small lang="ar">مواقيت الصلاة</small></span>
+      </a>
+      <nav aria-label="Main navigation" data-label-ar="التنقل الرئيسي">
+        <a href="#features" data-ar="المزايا">Features</a>
+        <a href="privacy/index.html" data-local data-ar="الخصوصية">Privacy</a>
+      </nav>
+      <a class="language" href="?lang=ar" lang="ar" data-language>العربية</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-ar="مواقيت الصلاة لأندرويد">PRAYER TIMES FOR ANDROID</p>
+          <h1 id="intro-title"><span data-ar="من الفجر">From Fajr</span><br><em data-ar="إلى العشاء.">to Isha.</em></h1>
+          <p class="lead" data-ar="مواقيت الصلاة حسب موقعك، وتنبيهات الأذان، وبوصلة القبلة، وأذكار يومك في تطبيق واحد.">Local prayer times, adhan reminders, a Qibla compass, and daily azkar in one app.</p>
+          <div class="actions">
+            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.musaed12.prayer_time"><span class="play" aria-hidden="true"></span><span data-ar="عرض على Google Play">View on Google Play</span></a>
+            <a class="button secondary" href="#features" data-ar="استكشف المزايا">Explore features</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-outer" aria-hidden="true"></div>
+          <div class="orbit orbit-inner" aria-hidden="true"></div>
+          <span class="orbit-star" aria-hidden="true">✦</span>
+          <div class="phone hero-phone">
+            <img src="assets/en-1-prayers.webp" data-screen="1-prayers" width="720" height="1163" alt="Prayer Times app showing the next prayer countdown and today’s schedule" data-alt-ar="تطبيق مواقيت الصلاة يعرض العد التنازلي للصلاة القادمة وجدول اليوم" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="highlights">
+      <ul class="wrap">
+        <li><span aria-hidden="true">✦</span><span data-ar="المواقيت تعمل دون إنترنت">Offline prayer times</span></li>
+        <li><span aria-hidden="true">✦</span><span data-ar="العربية والإنجليزية">Arabic &amp; English</span></li>
+        <li><span aria-hidden="true">✦</span><span data-ar="بلا إعلانات أو حسابات">No ads or accounts</span></li>
+      </ul>
+    </div>
+    <section id="features" class="section wrap">
+      <div class="section-heading">
+        <p class="eyebrow" data-ar="جولة في التطبيق">THE APP TOUR</p>
+        <h2 data-ar="أدوات لكل صلاة.">Tools for every prayer.</h2>
+        <p data-ar="اختر إحدى المزايا لتشاهد كيف تظهر في التطبيق.">Choose a feature to see it in the app.</p>
+      </div>
+      <div class="tour">
+        <div class="tabs" role="tablist" aria-label="App features" data-label-ar="مزايا التطبيق">
+          <button role="tab" type="button" id="tab-prayers" aria-controls="feature-panel" aria-selected="true" data-feature="prayers" data-ar="المواقيت">Prayer times</button>
+          <button role="tab" type="button" id="tab-adhan" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="adhan" data-ar="الأذان">Adhan</button>
+          <button role="tab" type="button" id="tab-widget" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="widget" data-ar="الويدجت">Widget</button>
+          <button role="tab" type="button" id="tab-qibla" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="qibla" data-ar="القبلة">Qibla</button>
+          <button role="tab" type="button" id="tab-mosques" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="mosques" data-ar="المساجد">Mosques</button>
+          <button role="tab" type="button" id="tab-ramadan" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="ramadan" data-ar="رمضان">Ramadan</button>
+          <button role="tab" type="button" id="tab-azkar" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="azkar" data-ar="الأذكار">Azkar</button>
+          <button role="tab" type="button" id="tab-timetable" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="timetable" data-ar="الجدول">Timetable</button>
+        </div>
+        <div class="tour-panel" id="feature-panel" role="tabpanel" aria-labelledby="tab-prayers" tabindex="0">
+          <div class="tour-copy">
+            <h3 id="feature-title">Know when it’s time.</h3>
+            <p id="feature-description">See the next prayer at a glance, with a live countdown and a full schedule for your location.</p>
+            <ul id="feature-details">
+              <li>Use your device location or choose a city, town, or village offline.</li>
+              <li>Choose Umm al-Qura or another supported calculation method and fine-tune the times.</li>
+            </ul>
+            <button class="text-button" id="expand-screen" type="button" data-ar="تكبير لقطة الشاشة">Enlarge screenshot</button>
+          </div>
+          <div class="tour-visual">
+            <div class="phone tour-phone">
+              <img id="feature-screen" src="assets/en-1-prayers.webp" width="720" height="1163" alt="Prayer times and the next prayer countdown" loading="lazy">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="privacy-band">
+      <div class="wrap privacy-grid">
+        <div>
+          <p class="eyebrow" data-ar="الخصوصية">PRIVACY</p>
+          <h2 data-ar="مواقيتك تُحسب على هاتفك.">Your times, calculated on your phone.</h2>
+        </div>
+        <div>
+          <p data-ar="يحسب التطبيق المواقيت ويجدول التنبيهات على جهازك. يمكنك اختيار مدينتك يدوياً أو السماح بالوصول إلى موقعك أثناء الاستخدام.">Prayer Times calculates your schedule and sets reminders on your device. Choose your city manually or allow location access while using the app.</p>
+          <a class="text-button" href="privacy/index.html" data-local data-ar="اقرأ سياسة الخصوصية">Read the privacy policy</a>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap faq">
+      <div><p class="eyebrow" data-ar="قبل التثبيت">BEFORE YOU INSTALL</p><h2 data-ar="أسئلة شائعة">Common questions</h2></div>
+      <div>
+        <details><summary data-ar="هل يعمل التطبيق دون إنترنت؟">Does it work offline?</summary><p data-ar="تعمل مواقيت الصلاة والبحث عن المدن والقرى وبوصلة القبلة والأذكار دون اتصال. تحتاج خريطة المساجد إلى الإنترنت لتحميل الخريطة.">Prayer times, place search, the Qibla compass, and azkar work offline. The mosque map uses an internet connection to load map tiles.</p></details>
+        <details><summary data-ar="هل يمكنني استخدامه دون مشاركة موقع الجهاز؟">Can I use it without sharing my device location?</summary><p data-ar="نعم. اختر مدينة أو قرية يدوياً للحصول على المواقيت دون منح التطبيق إذن الموقع.">Yes. Choose a city, town, or village manually to get prayer times without granting the app location permission.</p></details>
+        <details><summary data-ar="أين تتوفر خريطة المساجد القريبة؟">Where is the nearby mosque map available?</summary><p data-ar="يعرض التطبيق المساجد القريبة داخل المملكة العربية السعودية، بما فيها الجوامع التي تُقام فيها صلاة الجمعة عند توفر هذه المعلومة.">The in-app map covers Saudi Arabia. You can filter for Jumu’ah mosques where that information is available.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html" data-local><img src="assets/app-icon.png" width="43" height="43" alt=""><span>Prayer Times<small lang="ar">مواقيت الصلاة</small></span></a>
+      <div><a href="privacy/index.html" data-local data-ar="سياسة الخصوصية">Privacy policy</a><a href="https://play.google.com/store/apps/details?id=com.musaed12.prayer_time">Google Play</a></div>
+    </div>
+  </footer>
+  <dialog id="screen-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title" data-ar="لقطة شاشة التطبيق">App screenshot</h2><form method="dialog"><button type="submit" data-ar="إغلاق">Close</button></form></div>
+    <img id="dialog-screen" width="720" height="1163" alt="">
+  </dialog>
+</body>
+</html>
